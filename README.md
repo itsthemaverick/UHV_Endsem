@@ -52,6 +52,7 @@ UHV_Endsem/
 ├── unit2.html               # Unit II: Self & Body, Imagination & Sanyam-Swasthya
 ├── unit3.html               # Unit III: Family Trust, Respect, 9 Feelings & Human Order
 ├── unit4.html               # Unit IV: 4 Orders of Nature, Co-existence & Prof. Ethics
+├── nav.js                   # Lightweight progressive-enhancement mobile menu toggle
 ├── styles.css               # Shared editorial stylesheet, unit color themes & print rules
 └── README.md                # Project documentation
 ```
